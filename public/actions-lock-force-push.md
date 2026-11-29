@@ -1,5 +1,5 @@
 ---
-title: actions.lock を試した。タグの force push は防げたが、別リポジトリの再利用ワークフローと --relock は素通りした
+title: actions.lock を試したら別リポジトリの再利用ワークフローは素通りした
 tags:
   - GitHubActions
   - Security
