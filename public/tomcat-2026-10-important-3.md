@@ -1,5 +1,5 @@
 ---
-title: Tomcat 10月の Important 3件は既定の設定なら当たらない。使っているかの判定方法
+title: Tomcat 10月の Important 3件は既定の設定なら当たらなかった
 tags:
   - Java
   - Tomcat
