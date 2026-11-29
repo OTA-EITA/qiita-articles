@@ -1,7 +1,5 @@
 ---
-title: >-
-  phpMyAdmin 5.2.3 の CSRF（CVE-2026-119426）を手元で確かめた。原因はスーパーグローバルだけ消して PSR-7
-  のリクエストを消し忘れたこと
+title: phpMyAdmin の CSRF は PSR-7 のリクエストの消し忘れだった
 tags:
   - phpMyadmin
   - Security
