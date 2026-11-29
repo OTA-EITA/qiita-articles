@@ -1,5 +1,5 @@
 ---
-title: Datadog のセキュリティアラートを Bedrock の Claude で一次切り分けする設計。判断は人に残し、ログに混ざる「指示」を疑う
+title: Datadog のアラートを Bedrock の Claude で一次切り分けする
 tags:
   - AWS
   - bedrock
