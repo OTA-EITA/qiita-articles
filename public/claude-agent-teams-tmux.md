@@ -1,5 +1,5 @@
 ---
-title: Claude Code の agent teams を tmux で分割表示してレビューさせたら、「読むだけ」の指示は守られなかった
+title: Claude Code の agent teams は「読むだけ」の指示を守らなかった
 tags:
   - tmux
   - ClaudeCode
