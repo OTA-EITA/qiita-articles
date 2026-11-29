@@ -1,5 +1,5 @@
 ---
-title: Aurora MySQL の監査ログと auditd を S3 に集めて Athena で読むまでのハマりどころ 19 個
+title: Aurora MySQL の監査ログを Athena で読むまでのハマりどころ 19 個
 tags:
   - AWS
   - Aurora
