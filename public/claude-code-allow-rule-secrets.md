@@ -1,5 +1,5 @@
 ---
-title: Claude Code の「don't ask again」で、パスワードが設定ファイルに残っていた。手元だけで 74 件以上
+title: Claude Code の許可設定にパスワードが 74 件以上残っていた
 tags:
   - ClaudeCode
   - Security
