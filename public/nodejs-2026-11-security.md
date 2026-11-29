@@ -1,5 +1,5 @@
 ---
-title: Node.js 11月のセキュリティリリース（26.x・24.x・22.x）。自分の版の確かめ方と上げ方
+title: Node.js 11月のセキュリティリリース、自分の版の確かめ方
 tags:
   - Node.js
   - JavaScript
