@@ -1,5 +1,5 @@
 ---
-title: Prometheus のアラートをちゃんと理解したい人のための入門：for と rate() の範囲を間違えると、鳴りすぎるか一度も鳴らない
+title: Prometheus のアラートが鳴らないときは for と rate() を疑う
 tags:
   - prometheus
   - SRE
