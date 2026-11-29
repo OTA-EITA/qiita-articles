@@ -1,5 +1,5 @@
 ---
-title: 「公開から7日待つ」設定、lockfile に入った新しすぎる版は止まるのか npm・pnpm・Yarn で試した
+title: 公開から7日待つ設定、npm・pnpm・Yarn で止まったのは pnpm だけ
 tags:
   - npm
   - pnpm
