@@ -1,5 +1,5 @@
 ---
-title: OpenSSH on musl のパスワード認証バイパス（*sshole）を、musl と OpenSSH のソースで確かめた。CVE はまだ振られていない
+title: OpenSSH on musl のパスワード認証バイパスをソースで確かめた
 tags:
   - Security
   - OpenSSH
