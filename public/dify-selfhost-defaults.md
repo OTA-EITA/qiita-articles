@@ -1,5 +1,5 @@
 ---
-title: Dify 1.17.1 を .env.example のまま起動したら、コード実行ノードからプロキシを通らずに api へ届いた
+title: Dify を初期設定のまま立てたらコード実行ノードから api に届いた
 tags:
   - Dify
   - Docker
