@@ -1,7 +1,5 @@
 ---
-title: >-
-  Bundler の cooldown は Gemfile.lock にある版には効かない。bundle update --all でも残り、名前を指定した
-  gem だけ戻る
+title: Bundler の cooldown は Gemfile.lock にある版には効かない
 tags:
   - Ruby
   - Bundler
