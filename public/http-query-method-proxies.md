@@ -1,7 +1,5 @@
 ---
-title: >-
-  HTTP の QUERY メソッド（RFC 10008）は OWASP CRS の初期設定で 403
-  になる。HAProxy・Envoy・Traefik・Caddy・nginx は通した
+title: HTTP の QUERY メソッドは OWASP CRS の初期設定で 403 になる
 tags:
   - HTTP
   - waf
