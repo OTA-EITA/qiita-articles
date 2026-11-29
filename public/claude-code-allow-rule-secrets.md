@@ -7,7 +7,7 @@ tags:
   - MCP
   - SRE
 private: false
-updated_at: '2026-11-14T12:18:46+09:00'
+updated_at: '2026-11-29T22:48:21+09:00'
 id: 065e4b9c19785fd42d90
 organization_url_name: null
 slide: false
