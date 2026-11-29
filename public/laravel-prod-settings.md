@@ -1,5 +1,5 @@
 ---
-title: Laravel 13 の APP_DEBUG=true を本番に残すと、Cookie も SQL も伏せずに出る
+title: Laravel の APP_DEBUG=true は Cookie も SQL も伏せずに出す
 tags:
   - Laravel
   - PHP
