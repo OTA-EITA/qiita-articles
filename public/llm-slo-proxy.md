@@ -15,6 +15,8 @@ ignorePublish: false
 posting_campaign_uuid: null
 agreed_posting_campaign_term: false
 ---
+この記事は [LLM・LLM活用 Advent Calendar 2026](https://qiita.com/advent-calendar/2026/llm) の 5 日目の記事です。
+
 LLM の API 呼び出しを、ほかの外部 API と同じように SLO とエラーバジェットで見るための小さなプロキシ [llm-slo](https://github.com/OTA-EITA/llm-slo) を作りました。作っている途中で、OpenAI・Anthropic・Gemini で「入力トークン」に含まれるものが違うこと、OpenAI のストリームは頼まないと使用量を返さないこと、Prometheus 3 ではヒストグラムの `le="2"` が `le="2.0"` に変わってアラートが黙ること、の 3 つにぶつかりました。
 
 LLM を使う機能を本番で動かしていて「落ちていないか、遅くないか、いくらかかっているか」をアプリごとに Prometheus で見たい人向けです。自分で計測を組む場合にも、この 3 つは同じように踏むはずなので、確かめた結果を表にしました。
