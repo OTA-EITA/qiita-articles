@@ -15,6 +15,7 @@ ignorePublish: false
 posting_campaign_uuid: null
 agreed_posting_campaign_term: false
 ---
+この記事は [逆張りセキュリティ講座 Advent Calendar 2026](https://qiita.com/advent-calendar/2026/security) の 7 日目の記事です。
 
 10 月に自分のリポジトリを見直したら、公開されてから 1 週間たっていない依存が 30〜50 個ずつ入っていました。そこで「公開されたばかりの版は入れない」設定を入れ、ついでに本当に止まるのかを npm・pnpm・Yarn・Bundler・GitHub Actions で試しました。結果は、止まる場面より止まらない場面のほうが多いくらいでした。
 
