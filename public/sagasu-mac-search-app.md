@@ -15,6 +15,7 @@ ignorePublish: false
 posting_campaign_uuid: null
 agreed_posting_campaign_term: false
 ---
+この記事は [個人開発・OSS・運用のリアル Advent Calendar 2026](https://qiita.com/advent-calendar/2026/oss) の 4 日目の記事です。
 
 メモは Evernote、書類は PDF、写真は写真アプリ、打ち合わせの録音はボイスメモ。探すときに場所を思い出すところから始まるのが面倒で、全部まとめて中身で探せる Mac アプリを作りました。
 
