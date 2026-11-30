@@ -12,7 +12,7 @@ id: fbdce1ace80c0ecb4dad
 organization_url_name: null
 slide: false
 ignorePublish: false
-posting_campaign_uuid: null
+posting_campaign_uuid: f7fdc49e2b41b4eced92
 agreed_posting_campaign_term: false
 ---
 
