@@ -1,17 +1,19 @@
 ---
 title: Zabbix の 2026 年の CVE 15 件は、どの版に上げれば閉じるのか
 tags:
-  - Zabbix
+  - zabbix
   - 脆弱性
   - Security
   - 監視
   - SRE
 private: true
-updated_at: ''
-id: null
+updated_at: '2026-11-30T22:07:50+09:00'
+id: fbdce1ace80c0ecb4dad
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 この記事は [Zabbix Advent Calendar 2026](https://qiita.com/advent-calendar/2026/zabbix) の 3 日目の記事です。
