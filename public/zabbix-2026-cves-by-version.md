@@ -8,11 +8,11 @@ tags:
   - SRE
 private: false
 updated_at: '2026-11-30T22:07:50+09:00'
-id: fbdce1ace80c0ecb4dad
+id: f7fdc49e2b41b4eced92
 organization_url_name: null
 slide: false
 ignorePublish: false
-posting_campaign_uuid: f7fdc49e2b41b4eced92
+posting_campaign_uuid: null
 agreed_posting_campaign_term: false
 ---
 
