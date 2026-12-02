@@ -7,7 +7,7 @@ tags:
   - 監視
   - SRE
 private: false
-updated_at: '2026-11-30T22:07:50+09:00'
+updated_at: '2026-12-03T07:06:23+09:00'
 id: f7fdc49e2b41b4eced92
 organization_url_name: null
 slide: false
