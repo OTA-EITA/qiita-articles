@@ -1,10 +1,11 @@
 name: scheduled
 
-# Mon/Wed/Fri 08:00 JST: articles listed in schedule.json whose time has come
+# Daily 08:00 JST, retried at 09:00 JST (GitHub may drop a scheduled run): articles listed in schedule.json whose time has come
 # are switched from limited sharing to public, then published.
 on:
   schedule:
-    - cron: "0 23 * * 0,2,4"
+    - cron: "0 23 * * *"
+    - cron: "0 0 * * *"
   workflow_dispatch:
 
 permissions: {}
