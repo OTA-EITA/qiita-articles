@@ -6,7 +6,7 @@ tags:
   - SQLite
   - 個人開発
   - OCR
-private: true
+private: false
 updated_at: '2026-12-03T08:15:18+09:00'
 id: dc687054a515e377ddf7
 organization_url_name: null
