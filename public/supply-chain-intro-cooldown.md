@@ -7,7 +7,7 @@ tags:
   - GitHubActions
   - 初心者
 private: true
-updated_at: '2026-12-04T17:05:36+09:00'
+updated_at: '2026-12-05T09:08:05+09:00'
 id: 59fb9e0eb24eb3554be2
 organization_url_name: null
 slide: false

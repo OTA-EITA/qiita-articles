@@ -6,8 +6,8 @@ tags:
   - prometheus
   - 生成AI
   - Go
-private: true
-updated_at: '2026-12-04T17:05:36+09:00'
+private: false
+updated_at: '2026-12-05T09:08:06+09:00'
 id: 85113023df8acf468d62
 organization_url_name: null
 slide: false
