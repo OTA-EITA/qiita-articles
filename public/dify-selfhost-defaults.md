@@ -7,7 +7,7 @@ tags:
   - SRE
   - Go
 private: true
-updated_at: '2026-12-05T09:08:05+09:00'
+updated_at: '2026-12-06T09:03:56+09:00'
 id: 2ada1ea993e5911efae2
 organization_url_name: null
 slide: false

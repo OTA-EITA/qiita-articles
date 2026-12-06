@@ -7,11 +7,13 @@ tags:
   - zizmor
   - サプライチェーン攻撃
 private: true
-updated_at: ''
-id: null
+updated_at: '2026-12-06T09:03:56+09:00'
+id: 9ae8ea3ddf6e4527096c
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 この記事は [GitHub Actions Advent Calendar 2026](https://qiita.com/advent-calendar/2026/github-actions) の 10 日目の記事です。
 
