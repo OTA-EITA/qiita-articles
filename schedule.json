@@ -17,5 +17,6 @@
   "llm-slo-proxy.md": "2026-12-05T08:00:00+09:00",
   "sagasu-mac-search-app.md": "2026-12-04T08:00:00+09:00",
   "supply-chain-intro-cooldown.md": "2026-12-07T08:00:00+09:00",
-  "zabbix-2026-cves-by-version.md": "2026-12-03T07:00:00+09:00"
+  "zabbix-2026-cves-by-version.md": "2026-12-03T07:00:00+09:00",
+  "gha-pwn-request-own-repos.md": "2026-12-10T08:00:00+09:00"
 }
