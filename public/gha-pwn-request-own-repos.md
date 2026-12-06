@@ -7,7 +7,7 @@ tags:
   - zizmor
   - サプライチェーン攻撃
 private: true
-updated_at: '2026-12-06T09:03:56+09:00'
+updated_at: '2026-12-07T08:22:34+09:00'
 id: 9ae8ea3ddf6e4527096c
 organization_url_name: null
 slide: false

@@ -6,8 +6,8 @@ tags:
   - npm
   - GitHubActions
   - 初心者
-private: true
-updated_at: '2026-12-06T09:03:56+09:00'
+private: false
+updated_at: '2026-12-07T08:22:34+09:00'
 id: 59fb9e0eb24eb3554be2
 organization_url_name: null
 slide: false
