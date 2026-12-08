@@ -7,11 +7,13 @@ tags:
   - GitHubActions
   - CI
 private: true
-updated_at: ''
-id: null
+updated_at: '2026-12-08T20:47:21+09:00'
+id: 01e02cabebacc2ca96d3
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 この記事は [GitHub Actions Advent Calendar 2026](https://qiita.com/advent-calendar/2026/github-actions) の 15 日目の記事です。
 
