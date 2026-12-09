@@ -6,8 +6,8 @@ tags:
   - CI
   - zizmor
   - サプライチェーン攻撃
-private: true
-updated_at: '2026-12-09T08:13:31+09:00'
+private: false
+updated_at: '2026-12-10T08:17:30+09:00'
 id: 9ae8ea3ddf6e4527096c
 organization_url_name: null
 slide: false
