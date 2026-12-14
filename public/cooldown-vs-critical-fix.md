@@ -6,8 +6,8 @@ tags:
   - サプライチェーン攻撃
   - GitHubActions
   - CI
-private: true
-updated_at: '2026-12-10T08:17:29+09:00'
+private: false
+updated_at: '2026-12-15T08:17:32+09:00'
 id: 01e02cabebacc2ca96d3
 organization_url_name: null
 slide: false
