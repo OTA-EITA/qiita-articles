@@ -19,5 +19,6 @@
   "supply-chain-intro-cooldown.md": "2026-12-07T08:00:00+09:00",
   "zabbix-2026-cves-by-version.md": "2026-12-03T07:00:00+09:00",
   "gha-pwn-request-own-repos.md": "2026-12-10T08:00:00+09:00",
-  "cooldown-vs-critical-fix.md": "2026-12-15T08:00:00+09:00"
+  "cooldown-vs-critical-fix.md": "2026-12-15T08:00:00+09:00",
+  "sbom-image-missing-app-deps.md": "2026-12-18T08:00:00+09:00"
 }
