@@ -5,13 +5,15 @@ tags:
   - Docker
   - SBOM
   - npm
-  - Trivy
+  - trivy
 private: true
-updated_at: ''
-id: null
+updated_at: '2026-12-16T20:11:54+09:00'
+id: 3c83c624f596b58fbcd3
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 GitHub Actions でコンテナイメージに SBOM を付けて公開していましたが、中身を開いたらアプリが使っている hono も zod も載っていませんでした。載っていたのは Debian のパッケージと Node.js だけで、この SBOM を Trivy に渡すと「0 件」ではなく「検査していない」という結果になります。lockfile から作り直すと今度は `npm sbom` が依存を 1 つ落とし、別のツールでやっと 4 件そろいました。そろった SBOM で検査すると、公開中の版に勧告が 7 件出ました。
 
