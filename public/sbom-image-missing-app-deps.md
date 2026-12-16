@@ -83,6 +83,8 @@ sbom, tzdata, tzdata-legacy, zlib1g
 
 Debian のパッケージが 14 件、`pkg:generic/node@24.22.1` が 1 件、残りの 1 件は SBOM 自身です。hono・@hono/node-server・zod・yaml は 1 件もありません。
 
+![イメージに付いた SBOM のパッケージ名を一覧にし、hono・zod・yaml を grep しても見つからない様子](https://raw.githubusercontent.com/OTA-EITA/qiita-articles/main/images/sbom-image-missing-app-deps/sbom-contents.png)
+
 ## 載らなかった理由は Dockerfile にあった
 
 Dockerfile は 2 段です。build ステージで `npm ci` してから esbuild で `dist/server.js` の 1 ファイルにまとめ、実行ステージの distroless にはその 1 ファイルだけをコピーしています。
@@ -239,6 +241,8 @@ trivy sbom cdx-prod.json
 | hono | 4.13.13 | LOW | 4.13.16 |
 
 OSV の API（`api.osv.dev/v1/querybatch`）に purl で問い合わせても、同じ 7 件の GitHub Security Advisory が返りました。7 件とも公表は 2026-11-12 で、0.1.1 を出した 10-24 の時点では知られていなかったものです。出したあとに見つかる脆弱性を拾うのが SBOM の役目なので、まさにその場面で役に立っていませんでした。
+
+![イメージに付いた SBOM は Not scanned、lockfile から作った SBOM は 7 件という Trivy の結果](https://raw.githubusercontent.com/OTA-EITA/qiita-articles/main/images/sbom-image-missing-app-deps/trivy-compare.png)
 
 ## 自分のサービスに当たるかを確かめた
 
