@@ -7,7 +7,7 @@ tags:
   - npm
   - trivy
 private: true
-updated_at: '2026-12-16T20:11:54+09:00'
+updated_at: '2026-12-16T20:29:57+09:00'
 id: 3c83c624f596b58fbcd3
 organization_url_name: null
 slide: false
