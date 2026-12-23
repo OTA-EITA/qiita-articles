@@ -22,7 +22,7 @@ agreed_posting_campaign_term: false
 
 ところが選択肢の意味を3行書き足しただけで、8つとも全員賛成で終わるようになりました。複数の AI に議論させる仕組みを作ろうとしている人に、最初につまずく所として読んでもらえればと思います。
 
-![円卓の画面。発言の中で名前を呼んだ相手に、卓の上で線がつながる](https://raw.githubusercontent.com/OTA-EITA/qiita-articles/main/images/ai-roundtable-no-objection/entaku.png)
+![円卓の画面。発言の中で名前を呼ばれた席は、名札が明るくなる](https://raw.githubusercontent.com/OTA-EITA/qiita-articles/main/images/ai-roundtable-no-objection/entaku.png)
 
 ## 作ったもの
 
