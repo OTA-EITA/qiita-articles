@@ -24,7 +24,7 @@ AI に画面を作ってもらっていて、言ったとおりに直ってい�
 
 ![最後の画面。赤い円卓を囲んで人が座り、壁に円卓と書いた掛け軸がある](https://raw.githubusercontent.com/OTA-EITA/qiita-articles/main/images/entaku-design/4-table.png)
 
-これが最後の形です。ここに着くまでに、遠回りをしました。
+これが最後の形です。アプリは [GitHub](https://github.com/OTA-EITA/entaku) で公開しています。ここに着くまでに、遠回りをしました。
 
 ## 送った言葉は6つだけ
 
