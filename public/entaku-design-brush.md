@@ -3,15 +3,17 @@ title: AIに「達筆に」と頼み続けたら、円卓が円卓に見えな�
 tags:
   - ClaudeCode
   - AI
-  - デザイン
+  - Design
   - UI
   - 個人開発
 private: true
-updated_at: ''
-id: null
+updated_at: '2026-12-23T22:37:36+09:00'
+id: 75d8c1e08546374c706e
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 複数の AI が1つの質問について話し合う「円卓」というアプリを、Claude Code に作ってもらいました。機能は早くに動いたのに、画面は4回作り直しています。
