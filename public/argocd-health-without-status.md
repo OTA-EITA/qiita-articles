@@ -2,16 +2,18 @@
 title: Argo CD のヘルスチェック306本中12本は status なしで落ちた
 tags:
   - ArgoCD
-  - Kubernetes
+  - kubernetes
   - OSS
   - Lua
   - SRE
 private: true
-updated_at: ''
-id: null
+updated_at: '2026-12-23T21:11:44+09:00'
+id: c33922743489bfaafb70
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 Argo CD に入っている組み込みのヘルスチェック306本を、作ったばかりで `status` がまだないリソースに対して動かすと、2026年12月18日の時点で12本が Lua のエラーで落ちていました。落ちたリソースの健康状態は Unknown になり、同じアプリの中ではほかのリソースが Healthy でも、アプリ全体が Unknown に引っ張られます。
