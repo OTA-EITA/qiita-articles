@@ -26,7 +26,7 @@ agreed_posting_campaign_term: false
 
 ## 作ったもの
 
-手元のパソコンだけで動く小さな Web アプリで、外部のライブラリは使っていません。流れは4段階です。
+手元のパソコンだけで動く小さな Web アプリで、外部のライブラリは使っていません。Windows、macOS、Linux 用に [GitHub](https://github.com/OTA-EITA/entaku) で公開しています。流れは4段階です。
 
 1. 全員が、互いの答えを見ずに同時に答える
 2. 順番に、それまでの発言を読んで応じる
