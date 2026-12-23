@@ -21,5 +21,10 @@
   "gha-pwn-request-own-repos.md": "2026-12-10T08:00:00+09:00",
   "cooldown-vs-critical-fix.md": "2026-12-15T08:00:00+09:00",
   "sbom-image-missing-app-deps.md": "2026-12-18T08:00:00+09:00",
-  "argocd-health-without-status.md": "2026-12-24T08:00:00+09:00"
+  "argocd-health-without-status.md": "2026-12-24T08:00:00+09:00",
+  "claude-code-iiyo-log.md": "2026-12-25T08:00:00+09:00",
+  "ai-roundtable-no-objection.md": "2026-12-28T08:00:00+09:00",
+  "entaku-design-brush.md": "2026-12-30T08:00:00+09:00",
+  "prometheus-absent-cronjob.md": "2027-01-04T08:00:00+09:00",
+  "dependabot-red-prs.md": "2027-01-06T08:00:00+09:00"
 }
