@@ -6,8 +6,8 @@ tags:
   - OSS
   - Lua
   - SRE
-private: true
-updated_at: '2026-12-23T23:26:01+09:00'
+private: false
+updated_at: '2026-12-24T08:21:55+09:00'
 id: c33922743489bfaafb70
 organization_url_name: null
 slide: false
