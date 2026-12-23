@@ -7,11 +7,13 @@ tags:
   - AIエージェント
   - 個人開発
 private: true
-updated_at: ''
-id: null
+updated_at: '2026-12-23T22:29:49+09:00'
+id: 71a5fe3a44ea6d2d0e54
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 1つ質問すると複数の AI が答え、そのまま互いに議論して結論を出す「円卓」を作りました。Claude の Opus、Sonnet、Haiku を座らせ、「金曜の午後にデプロイしていい？」のような8つの議題で話し合わせています。

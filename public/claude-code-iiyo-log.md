@@ -7,11 +7,13 @@ tags:
   - AIエージェント
   - ポエム
 private: true
-updated_at: ''
-id: null
+updated_at: '2026-12-23T22:29:49+09:00'
+id: d338121a221f3a162a2b
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 Claude Code に自分が何を頼んでいるのか、手元に残っている記録を数えてみました。2026年7月13日から12月23日のうち、使っていた137日ぶんで、送った文は12,372件。ひと言だけの返事で一番多かったのは「いいよ」の493件でした。

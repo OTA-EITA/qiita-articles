@@ -5,13 +5,15 @@ tags:
   - dependabot
   - GitHubActions
   - CI
-  - セキュリティ
+  - Security
 private: true
-updated_at: ''
-id: null
+updated_at: '2026-12-23T22:29:49+09:00'
+id: f4daa631029e985aa546
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 ためていた Dependabot の PR を片づけました。開いたままの41本のうち、11本は CI が赤くなっていました。「新しい版で何かが壊れたのだろう」と思い込んで、後回しにしていたものです。

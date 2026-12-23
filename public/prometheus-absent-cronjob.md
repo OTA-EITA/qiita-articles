@@ -7,11 +7,13 @@ tags:
   - SRE
   - OSS
 private: true
-updated_at: ''
-id: null
+updated_at: '2026-12-23T22:29:49+09:00'
+id: 492f90b05f7500d08e87
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 「CronJob が1時間以上終わらなければ知らせる」というアラートがあります。スターが8,000を超えるアラート集 [awesome-prometheus-alerts](https://github.com/samber/awesome-prometheus-alerts) に入っていたルールです。
