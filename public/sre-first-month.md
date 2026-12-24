@@ -7,11 +7,13 @@ tags:
   - Terraform
   - キャリア
 private: true
-updated_at: ''
-id: null
+updated_at: '2026-12-25T07:40:08+09:00'
+id: fa47416f25892ad4eab2
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 新しい案件に入ると、構成図、監視、権限、費用と、見るものが一度に押し寄せます。私は「待ってくれないもの」から順に見ます。構成図は来週も同じ場所にありますが、先月のピークの記録は、見ないうちに細かさが失われるからです。
