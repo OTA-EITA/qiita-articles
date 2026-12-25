@@ -6,8 +6,8 @@ tags:
   - 生成AI
   - AIエージェント
   - ポエム
-private: true
-updated_at: '2026-12-25T07:40:08+09:00'
+private: false
+updated_at: '2026-12-25T10:10:10+09:00'
 id: d338121a221f3a162a2b
 organization_url_name: null
 slide: false
