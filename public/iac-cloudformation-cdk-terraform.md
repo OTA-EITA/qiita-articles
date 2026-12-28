@@ -7,11 +7,13 @@ tags:
   - Terraform
   - IaC
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-28T23:51:02+09:00'
+id: e3607f75e856cfff9446
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 CloudFormation、CDK、Terraform を、それぞれ別の案件で使ってきました。書き方の違いには、そのうち慣れます。慣れたあとも差が残るのは、動いている環境を変えるときです。
