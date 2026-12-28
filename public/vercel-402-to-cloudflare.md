@@ -6,7 +6,7 @@ tags:
   - cloudflare
   - 初心者
   - SRE
-private: true
+private: false
 updated_at: ''
 id: null
 organization_url_name: null
