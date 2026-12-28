@@ -7,11 +7,13 @@ tags:
   - 初心者
   - SRE
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-28T23:07:07+09:00'
+id: aaa4793235fd762da28c
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 12月24日の朝7時39分、運営しているサイトの全ページが `402 Payment Required` を返していました。Vercel の無料プランで、1か月に使える CDN リクエスト100万回を使い切ったのが原因です。Cloudflare Workers に移し、8時15分に全ページが開くところまで戻しました。
