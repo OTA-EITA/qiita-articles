@@ -7,7 +7,7 @@ tags:
   - CI
   - Security
 private: true
-updated_at: '2026-12-30T10:01:35+09:00'
+updated_at: '2026-12-30T10:55:21+09:00'
 id: f4daa631029e985aa546
 organization_url_name: null
 slide: false
