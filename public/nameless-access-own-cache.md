@@ -1,17 +1,19 @@
 ---
 title: 名前のない大量アクセスの正体は、自分のサイトのキャッシュだった
 tags:
-  - Cloudflare
+  - cloudflare
   - CloudflareWorkers
   - D1
   - SRE
   - 個人開発
 private: true
-updated_at: ''
-id: null
+updated_at: '2026-12-31T16:53:45+09:00'
+id: 90a83bb67453006d487b
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 Cloudflare Workers と D1 で動かしているサイトが、12月に上限超えで止まりました。調べると、ブラウザ名を名乗らないアクセスが1時間に3,000回以上来ています。行儀の悪いクローラーだと考えて、対策を入れました。

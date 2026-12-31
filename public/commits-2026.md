@@ -7,11 +7,13 @@ tags:
   - ポエム
   - ClaudeCode
 private: true
-updated_at: ''
-id: null
+updated_at: '2026-12-31T16:53:45+09:00'
+id: b1f38ee950599f90eeba
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 年が明けたので、去年1年分の自分のコミットを数えました。19,179件ありました。そのうち9,049件、47%が12月です。
