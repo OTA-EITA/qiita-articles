@@ -7,7 +7,7 @@ tags:
   - SRE
   - 個人開発
 private: true
-updated_at: '2026-12-31T16:53:45+09:00'
+updated_at: '2027-01-01T12:31:20+09:00'
 id: 90a83bb67453006d487b
 organization_url_name: null
 slide: false
