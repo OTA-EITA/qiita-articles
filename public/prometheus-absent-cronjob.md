@@ -7,7 +7,7 @@ tags:
   - SRE
   - OSS
 private: true
-updated_at: '2027-01-01T12:31:20+09:00'
+updated_at: '2027-01-02T01:50:00+09:00'
 id: 492f90b05f7500d08e87
 organization_url_name: null
 slide: false

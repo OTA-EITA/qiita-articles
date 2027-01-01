@@ -7,8 +7,8 @@ tags:
   - フロントエンド
   - 個人開発
 private: true
-updated_at: ''
-id: null
+updated_at: '2027-01-02T01:50:00+09:00'
+id: 24ee96fb5bc7756117f1
 organization_url_name: null
 slide: false
 ignorePublish: false
